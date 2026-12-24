@@ -1,0 +1,11 @@
+segment_rank,job,balance_quartile,customers,conversion_pct,lift_vs_cold_average
+1,retired,4,608,24.84,2.71
+2,retired,3,430,19.07,2.08
+3,management,4,2305,13.36,1.46
+4,technician,4,1469,12.73,1.39
+5,admin.,4,889,11.92,1.3
+6,self-employed,4,353,11.9,1.3
+7,unemployed,4,305,11.15,1.22
+8,retired,2,371,11.05,1.21
+9,management,3,1878,10.97,1.2
+10,admin.,2,1066,10.41,1.14
