@@ -48,9 +48,3 @@ results/    query output as CSV
 charts/     charts used above
 analyze.py  runs everything
 ```
-
-## Credits
-
-Data: S. Moro, P. Rita and P. Cortez, [Bank Marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing), UCI Machine Learning Repository, CC BY 4.0.
-
-Code and write-up developed with AI assistance (Claude).
